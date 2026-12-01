@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนศรีสุนทรสีลวิสุทธิ์",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียนศรีสุนทรสีลวิสุทธิ์และวัดล้อมแรด แบบ 3 มิติ Low-Poly โต้ตอบได้ พร้อมระบบปรับเวลา กลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
